@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Escala de Trabalho</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Escala de Trabalho</h1>
+
+<div class="controle-periodo">
+    <label for="dataInicio">De:</label>
+    <input type="date" id="dataInicio">
+
+    <label for="dataFim">Até:</label>
+    <input type="date" id="dataFim">
+
+    <button onclick="gerarEscala()">Gerar Escala</button>
+</div>
+
+<div id="calendario"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
